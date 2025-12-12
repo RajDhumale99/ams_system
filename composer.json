@@ -1,0 +1,12 @@
+{
+    "name": "a/ams_system",
+    "autoload": {
+        "psr-4": {
+            "A\\AmsSystem\\": "src/"
+        }
+    },
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "phpoffice/phpspreadsheet": "^5.3"
+    }
+}
